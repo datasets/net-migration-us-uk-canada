@@ -1,0 +1,307 @@
+{
+  "name": "net-migration-us-uk-canada",
+  "title": "Net Migration to the US, UK and Canada",
+  "description": "Net international migration to the United States, the United Kingdom and Canada, year to June, with rates per 1,000 people. All three surged after the pandemic and then fell back: UK net migration dropped from 944,000 at its peak to 77,000 in the year to June 2026, and Canada's from 1.1 million to 150,000.",
+  "licenses": [
+    {
+      "name": "US-PD",
+      "path": "https://www.census.gov/about/policies/open-gov/open-data.html",
+      "title": "US Census Bureau data: works of the US federal government, public domain"
+    },
+    {
+      "name": "OGL-UK-3.0",
+      "path": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "title": "Open Government Licence v3.0 (ONS)"
+    },
+    {
+      "name": "StatCan-Open-Licence",
+      "path": "https://www.statcan.gc.ca/en/terms-conditions/open-licence",
+      "title": "Statistics Canada Open Licence"
+    }
+  ],
+  "sources": [
+    {
+      "title": "US Census Bureau, Vintage 2025 national and state population estimates (NST-EST2025-ALLDATA)",
+      "path": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/state/totals/NST-EST2025-ALLDATA.csv"
+    },
+    {
+      "title": "US Census Bureau, Vintage 2020 national population estimates (NST-EST2020-alldata)",
+      "path": "https://www2.census.gov/programs-surveys/popest/datasets/2010-2020/national/totals/nst-est2020-alldata.csv"
+    },
+    {
+      "title": "ONS, Long-term international migration, provisional: year ending June 2026 (published 26 November 2026)",
+      "path": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/datasets/longterminternationalimmigrationemigrationandnetmigrationflowsprovisional"
+    },
+    {
+      "title": "ONS, UK population mid-year estimate (UKPOP)",
+      "path": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/timeseries/ukpop/pop"
+    },
+    {
+      "title": "Statistics Canada, Table 17-10-0008-01 Estimates of the components of demographic growth, annual (DOI 10.25318/1710000801-eng)",
+      "path": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000801"
+    },
+    {
+      "title": "Statistics Canada, Table 17-10-0009-01 Population estimates, quarterly (DOI 10.25318/1710000901-eng)",
+      "path": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901"
+    },
+    {
+      "title": "Statistics Canada, Table 17-10-0040-01 Estimates of the components of international migration, quarterly (DOI 10.25318/1710004001-eng)",
+      "path": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710004001"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-13"
+  },
+  "resources": [
+    {
+      "name": "net-migration-annual",
+      "path": "data/net-migration-annual.csv",
+      "format": "csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string"
+          },
+          {
+            "name": "year_ending",
+            "type": "date",
+            "description": "Last day of the 12-month period (all three series run July to June)"
+          },
+          {
+            "name": "period",
+            "type": "string"
+          },
+          {
+            "name": "net_migration",
+            "type": "integer",
+            "description": "Net international migration in the 12 months: arrivals minus departures, persons"
+          },
+          {
+            "name": "population",
+            "type": "integer",
+            "description": "Population at the end of the period (1 July; UK mid-year)"
+          },
+          {
+            "name": "net_migration_per_1000",
+            "type": "number",
+            "description": "Net migration per 1,000 people, using the end-of-period population"
+          },
+          {
+            "name": "source",
+            "type": "string"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "US: estimate. UK: estimate, or provisional where ONS marks it P. Canada: final, updated or preliminary, as Statistics Canada labels each year"
+          }
+        ],
+        "primaryKey": [
+          "country",
+          "year_ending"
+        ]
+      }
+    },
+    {
+      "name": "uk-rolling-by-nationality",
+      "path": "data/uk-rolling-by-nationality.csv",
+      "format": "csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "year_ending",
+            "type": "date",
+            "description": "Last day of the rolling 12-month period"
+          },
+          {
+            "name": "immigration_all",
+            "type": "integer",
+            "description": "Immigration (all nationalities), persons, rounded to the nearest 1,000 by ONS"
+          },
+          {
+            "name": "immigration_british",
+            "type": "integer",
+            "description": "Immigration (British nationals), persons, rounded to the nearest 1,000 by ONS"
+          },
+          {
+            "name": "immigration_eu",
+            "type": "integer",
+            "description": "Immigration (EU+ nationals), persons, rounded to the nearest 1,000 by ONS"
+          },
+          {
+            "name": "immigration_non_eu",
+            "type": "integer",
+            "description": "Immigration (non-EU+ nationals), persons, rounded to the nearest 1,000 by ONS"
+          },
+          {
+            "name": "emigration_all",
+            "type": "integer",
+            "description": "Emigration (all nationalities), persons, rounded to the nearest 1,000 by ONS"
+          },
+          {
+            "name": "emigration_british",
+            "type": "integer",
+            "description": "Emigration (British nationals), persons, rounded to the nearest 1,000 by ONS"
+          },
+          {
+            "name": "emigration_eu",
+            "type": "integer",
+            "description": "Emigration (EU+ nationals), persons, rounded to the nearest 1,000 by ONS"
+          },
+          {
+            "name": "emigration_non_eu",
+            "type": "integer",
+            "description": "Emigration (non-EU+ nationals), persons, rounded to the nearest 1,000 by ONS"
+          },
+          {
+            "name": "net_all",
+            "type": "integer",
+            "description": "Net (all nationalities), persons, rounded to the nearest 1,000 by ONS"
+          },
+          {
+            "name": "net_british",
+            "type": "integer",
+            "description": "Net (British nationals), persons, rounded to the nearest 1,000 by ONS"
+          },
+          {
+            "name": "net_eu",
+            "type": "integer",
+            "description": "Net (EU+ nationals), persons, rounded to the nearest 1,000 by ONS"
+          },
+          {
+            "name": "net_non_eu",
+            "type": "integer",
+            "description": "Net (non-EU+ nationals), persons, rounded to the nearest 1,000 by ONS"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "estimate, or provisional where ONS marks it P"
+          }
+        ],
+        "primaryKey": [
+          "year_ending"
+        ]
+      }
+    },
+    {
+      "name": "canada-quarterly",
+      "path": "data/canada-quarterly.csv",
+      "format": "csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "quarter_start",
+            "type": "date",
+            "description": "First day of the quarter"
+          },
+          {
+            "name": "immigrants",
+            "type": "integer"
+          },
+          {
+            "name": "net_emigration",
+            "type": "integer",
+            "description": "Emigrants minus returning emigrants plus net temporary emigration (Statistics Canada counts temporary emigration separately only for 1991 to June 2016)"
+          },
+          {
+            "name": "net_non_permanent_residents",
+            "type": "integer",
+            "description": "Change in temporary residents (workers, students, asylum claimants)"
+          },
+          {
+            "name": "net_international_migration",
+            "type": "integer",
+            "description": "Immigrants minus net emigration plus net non-permanent residents"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "final, updated or preliminary, as Statistics Canada labels the year (July to June) the quarter falls in"
+          }
+        ],
+        "primaryKey": [
+          "quarter_start"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "net-migration-rate",
+      "title": "Net migration surged in Canada and the UK after 2021, then fell sharply",
+      "resources": [
+        "net-migration-annual"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "filter": "year(datum.year_ending) >= 2012"
+          }
+        ],
+        "mark": {
+          "type": "line",
+          "strokeWidth": 2.5,
+          "point": true
+        },
+        "encoding": {
+          "x": {
+            "field": "year_ending",
+            "type": "temporal",
+            "timeUnit": "year",
+            "axis": {
+              "title": "Year to June",
+              "format": "%Y"
+            }
+          },
+          "y": {
+            "field": "net_migration_per_1000",
+            "type": "quantitative",
+            "axis": {
+              "title": "Net migration per 1,000 people"
+            }
+          },
+          "color": {
+            "field": "country",
+            "type": "nominal",
+            "title": null,
+            "scale": {
+              "domain": [
+                "Canada",
+                "United Kingdom",
+                "United States"
+              ],
+              "range": [
+                "#c2410c",
+                "#1d4ed8",
+                "#15803d"
+              ]
+            },
+            "legend": {
+              "orient": "top"
+            }
+          }
+        },
+        "config": {
+          "view": {
+            "stroke": null
+          },
+          "axis": {
+            "labelFontSize": 12,
+            "titleFontSize": 12,
+            "labelColor": "#555555",
+            "titleColor": "#555555",
+            "gridColor": "#e5e5e5"
+          }
+        }
+      }
+    }
+  ],
+  "status": "structured"
+}

@@ -1,0 +1,86 @@
+country,year_ending,period,net_migration,population,net_migration_per_1000,source,status
+United States,2011-06-30,Jul 2010 to Jun 2011,795295,311583481,2.55,"US Census Bureau, population estimates Vintage 2020",estimate
+United States,2012-06-30,Jul 2011 to Jun 2012,858736,313877662,2.74,"US Census Bureau, population estimates Vintage 2020",estimate
+United States,2013-06-30,Jul 2012 to Jun 2013,849728,316059947,2.69,"US Census Bureau, population estimates Vintage 2020",estimate
+United States,2014-06-30,Jul 2013 to Jun 2014,945635,318386329,2.97,"US Census Bureau, population estimates Vintage 2020",estimate
+United States,2015-06-30,Jul 2014 to Jun 2015,1060115,320738994,3.31,"US Census Bureau, population estimates Vintage 2020",estimate
+United States,2016-06-30,Jul 2015 to Jun 2016,1065017,323071755,3.30,"US Census Bureau, population estimates Vintage 2020",estimate
+United States,2017-06-30,Jul 2016 to Jun 2017,948392,325122128,2.92,"US Census Bureau, population estimates Vintage 2020",estimate
+United States,2018-06-30,Jul 2017 to Jun 2018,719871,326838199,2.20,"US Census Bureau, population estimates Vintage 2020",estimate
+United States,2019-06-30,Jul 2018 to Jun 2019,568639,328329953,1.73,"US Census Bureau, population estimates Vintage 2020",estimate
+United States,2020-06-30,Jul 2019 to Jun 2020,477029,329484123,1.45,"US Census Bureau, population estimates Vintage 2020",estimate
+United States,2021-06-30,Jul 2020 to Jun 2021,376026,332100166,1.13,"US Census Bureau, population estimates Vintage 2025",estimate
+United States,2022-06-30,Jul 2021 to Jun 2022,1672112,333996304,5.01,"US Census Bureau, population estimates Vintage 2025",estimate
+United States,2023-06-30,Jul 2022 to Jun 2023,2264137,336755052,6.72,"US Census Bureau, population estimates Vintage 2025",estimate
+United States,2024-06-30,Jul 2023 to Jun 2024,2734468,340003797,8.04,"US Census Bureau, population estimates Vintage 2025",estimate
+United States,2025-06-30,Jul 2024 to Jun 2025,1262202,341784857,3.69,"US Census Bureau, population estimates Vintage 2025",estimate
+United Kingdom,2012-06-30,Jul 2011 to Jun 2012,162000,63710500,2.54,"ONS long-term international migration, provisional, YE June 2026 (Table 1)",estimate
+United Kingdom,2013-06-30,Jul 2012 to Jun 2013,215000,64138200,3.35,"ONS long-term international migration, provisional, YE June 2026 (Table 1)",estimate
+United Kingdom,2014-06-30,Jul 2013 to Jun 2014,248000,64618700,3.84,"ONS long-term international migration, provisional, YE June 2026 (Table 1)",estimate
+United Kingdom,2015-06-30,Jul 2014 to Jun 2015,296000,65087000,4.55,"ONS long-term international migration, provisional, YE June 2026 (Table 1)",estimate
+United Kingdom,2016-06-30,Jul 2015 to Jun 2016,321000,65605800,4.89,"ONS long-term international migration, provisional, YE June 2026 (Table 1)",estimate
+United Kingdom,2017-06-30,Jul 2016 to Jun 2017,200000,65964300,3.03,"ONS long-term international migration, provisional, YE June 2026 (Table 1)",estimate
+United Kingdom,2018-06-30,Jul 2017 to Jun 2018,216000,66286700,3.26,"ONS long-term international migration, provisional, YE June 2026 (Table 1)",estimate
+United Kingdom,2019-06-30,Jul 2018 to Jun 2019,224000,66627500,3.36,"ONS long-term international migration, provisional, YE June 2026 (Table 1)",estimate
+United Kingdom,2020-06-30,Jul 2019 to Jun 2020,111000,66739900,1.66,"ONS long-term international migration, provisional, YE June 2026 (Table 1)",estimate
+United Kingdom,2021-06-30,Jul 2020 to Jun 2021,251000,66978000,3.75,"ONS long-term international migration, provisional, YE June 2026 (Table 1)",estimate
+United Kingdom,2022-06-30,Jul 2021 to Jun 2022,681000,67680000,10.06,"ONS long-term international migration, provisional, YE June 2026 (Table 1)",estimate
+United Kingdom,2023-06-30,Jul 2022 to Jun 2023,924000,68588000,13.47,"ONS long-term international migration, provisional, YE June 2026 (Table 1)",estimate
+United Kingdom,2024-06-30,Jul 2023 to Jun 2024,649000,69256300,9.37,"ONS long-term international migration, provisional, YE June 2026 (Table 1)",estimate
+United Kingdom,2025-06-30,Jul 2024 to Jun 2025,204000,69483900,2.94,"ONS long-term international migration, provisional, YE June 2026 (Table 1)",provisional
+United Kingdom,2026-06-30,Jul 2025 to Jun 2026,77000,69564000,1.11,"ONS long-term international migration, provisional, YE June 2026 (Table 1)",provisional
+Canada,1972-06-30,Jul 1971 to Jun 1972,93456,22218463,4.21,"Statistics Canada, table 17-10-0008-01",final
+Canada,1973-06-30,Jul 1972 to Jun 1973,118787,22491777,5.28,"Statistics Canada, table 17-10-0008-01",final
+Canada,1974-06-30,Jul 1973 to Jun 1974,168701,22807969,7.40,"Statistics Canada, table 17-10-0008-01",final
+Canada,1975-06-30,Jul 1974 to Jun 1975,176770,23143275,7.64,"Statistics Canada, table 17-10-0008-01",final
+Canada,1976-06-30,Jul 1975 to Jun 1976,136715,23449808,5.83,"Statistics Canada, table 17-10-0008-01",final
+Canada,1977-06-30,Jul 1976 to Jun 1977,103872,23725843,4.38,"Statistics Canada, table 17-10-0008-01",final
+Canada,1978-06-30,Jul 1977 to Jun 1978,66533,23963203,2.78,"Statistics Canada, table 17-10-0008-01",final
+Canada,1979-06-30,Jul 1978 to Jun 1979,61651,24201544,2.55,"Statistics Canada, table 17-10-0008-01",final
+Canada,1980-06-30,Jul 1979 to Jun 1980,138290,24515667,5.64,"Statistics Canada, table 17-10-0008-01",final
+Canada,1981-06-30,Jul 1980 to Jun 1981,122712,24819915,4.94,"Statistics Canada, table 17-10-0008-01",final
+Canada,1982-06-30,Jul 1981 to Jun 1982,118526,25116942,4.72,"Statistics Canada, table 17-10-0008-01",final
+Canada,1983-06-30,Jul 1982 to Jun 1983,74053,25366451,2.92,"Statistics Canada, table 17-10-0008-01",final
+Canada,1984-06-30,Jul 1983 to Jun 1984,61907,25607053,2.42,"Statistics Canada, table 17-10-0008-01",final
+Canada,1985-06-30,Jul 1984 to Jun 1985,59502,25842116,2.30,"Statistics Canada, table 17-10-0008-01",final
+Canada,1986-06-30,Jul 1985 to Jun 1986,86299,26100278,3.31,"Statistics Canada, table 17-10-0008-01",final
+Canada,1987-06-30,Jul 1986 to Jun 1987,158565,26446601,6.00,"Statistics Canada, table 17-10-0008-01",final
+Canada,1988-06-30,Jul 1987 to Jun 1988,167703,26791747,6.26,"Statistics Canada, table 17-10-0008-01",final
+Canada,1989-06-30,Jul 1988 to Jun 1989,292072,27276781,10.71,"Statistics Canada, table 17-10-0008-01",final
+Canada,1990-06-30,Jul 1989 to Jun 1990,206352,27691138,7.45,"Statistics Canada, table 17-10-0008-01",final
+Canada,1991-06-30,Jul 1990 to Jun 1991,140045,28037420,4.99,"Statistics Canada, table 17-10-0008-01",final
+Canada,1992-06-30,Jul 1991 to Jun 1992,151887,28371264,5.35,"Statistics Canada, table 17-10-0008-01",final
+Canada,1993-06-30,Jul 1992 to Jun 1993,147247,28684764,5.13,"Statistics Canada, table 17-10-0008-01",final
+Canada,1994-06-30,Jul 1993 to Jun 1994,160320,29000663,5.53,"Statistics Canada, table 17-10-0008-01",final
+Canada,1995-06-30,Jul 1994 to Jun 1995,153160,29302311,5.23,"Statistics Canada, table 17-10-0008-01",final
+Canada,1996-06-30,Jul 1995 to Jun 1996,167546,29610218,5.66,"Statistics Canada, table 17-10-0008-01",final
+Canada,1997-06-30,Jul 1996 to Jun 1997,165616,29905948,5.54,"Statistics Canada, table 17-10-0008-01",final
+Canada,1998-06-30,Jul 1997 to Jun 1998,131768,30155173,4.37,"Statistics Canada, table 17-10-0008-01",final
+Canada,1999-06-30,Jul 1998 to Jun 1999,135427,30401286,4.45,"Statistics Canada, table 17-10-0008-01",final
+Canada,2000-06-30,Jul 1999 to Jun 2000,174769,30685730,5.70,"Statistics Canada, table 17-10-0008-01",final
+Canada,2001-06-30,Jul 2000 to Jun 2001,236760,31020855,7.63,"Statistics Canada, table 17-10-0008-01",final
+Canada,2002-06-30,Jul 2001 to Jun 2002,237935,31359199,7.59,"Statistics Canada, table 17-10-0008-01",final
+Canada,2003-06-30,Jul 2002 to Jun 2003,183749,31642461,5.81,"Statistics Canada, table 17-10-0008-01",final
+Canada,2004-06-30,Jul 2003 to Jun 2004,194146,31938807,6.08,"Statistics Canada, table 17-10-0008-01",final
+Canada,2005-06-30,Jul 2004 to Jun 2005,200175,32242732,6.21,"Statistics Canada, table 17-10-0008-01",final
+Canada,2006-06-30,Jul 2005 to Jun 2006,216100,32571193,6.63,"Statistics Canada, table 17-10-0008-01",final
+Canada,2007-06-30,Jul 2006 to Jun 2007,219751,32888886,6.68,"Statistics Canada, table 17-10-0008-01",final
+Canada,2008-06-30,Jul 2007 to Jun 2008,250003,33247298,7.52,"Statistics Canada, table 17-10-0008-01",final
+Canada,2009-06-30,Jul 2008 to Jun 2009,269208,33630069,8.00,"Statistics Canada, table 17-10-0008-01",final
+Canada,2010-06-30,Jul 2009 to Jun 2010,262804,34005902,7.73,"Statistics Canada, table 17-10-0008-01",final
+Canada,2011-06-30,Jul 2010 to Jun 2011,231005,34339221,6.73,"Statistics Canada, table 17-10-0008-01",final
+Canada,2012-06-30,Jul 2011 to Jun 2012,260557,34713395,7.51,"Statistics Canada, table 17-10-0008-01",final
+Canada,2013-06-30,Jul 2012 to Jun 2013,260834,35080992,7.44,"Statistics Canada, table 17-10-0008-01",final
+Canada,2014-06-30,Jul 2013 to Jun 2014,247302,35434066,6.98,"Statistics Canada, table 17-10-0008-01",final
+Canada,2015-06-30,Jul 2014 to Jun 2015,176890,35704498,4.95,"Statistics Canada, table 17-10-0008-01",final
+Canada,2016-06-30,Jul 2015 to Jun 2016,303739,36110803,8.41,"Statistics Canada, table 17-10-0008-01",final
+Canada,2017-06-30,Jul 2016 to Jun 2017,319990,36545075,8.76,"Statistics Canada, table 17-10-0008-01",final
+Canada,2018-06-30,Jul 2017 to Jun 2018,426077,37072620,11.49,"Statistics Canada, table 17-10-0008-01",final
+Canada,2019-06-30,Jul 2018 to Jun 2019,447470,37618495,11.89,"Statistics Canada, table 17-10-0008-01",final
+Canada,2020-06-30,Jul 2019 to Jun 2020,327749,38028638,8.62,"Statistics Canada, table 17-10-0008-01",final
+Canada,2021-06-30,Jul 2020 to Jun 2021,148869,38239864,3.89,"Statistics Canada, table 17-10-0008-01",final
+Canada,2022-06-30,Jul 2021 to Jun 2022,666621,38945628,17.12,"Statistics Canada, table 17-10-0008-01",final
+Canada,2023-06-30,Jul 2022 to Jun 2023,1057443,40022704,26.42,"Statistics Canada, table 17-10-0008-01",final
+Canada,2024-06-30,Jul 2023 to Jun 2024,1108060,41162593,26.92,"Statistics Canada, table 17-10-0008-01",updated
+Canada,2025-06-30,Jul 2024 to Jun 2025,408690,41608982,9.82,"Statistics Canada, table 17-10-0008-01",updated
+Canada,2026-06-30,Jul 2025 to Jun 2026,151781,41798407,3.63,"Statistics Canada, table 17-10-0008-01",preliminary
