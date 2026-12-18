@@ -1,4 +1,4 @@
-Net international migration to the United States, the United Kingdom and Canada: people arriving minus people leaving, for each 12 months to June, with rates per 1,000 people. Annual series from 2011 (US), 2012 (UK) and 1972 (Canada), plus rolling UK figures by nationality and quarterly Canadian components.
+UK net migration fell from 944,000 at its peak to 77,000 in the year to June 2026, and Canada's from 1.1 million to 150,000; all three countries surged after the pandemic and then fell back. Net international migration to the United States, the United Kingdom and Canada: people arriving minus people leaving, for each 12 months to June, with rates per 1,000 people. Annual series from 2011 (US), 2012 (UK) and 1972 (Canada), plus rolling UK figures by nationality and quarterly Canadian components.
 
 ## What stands out
 

@@ -1,7 +1,7 @@
 {
   "name": "net-migration-us-uk-canada",
   "title": "Net Migration to the US, UK and Canada",
-  "description": "Net international migration to the United States, the United Kingdom and Canada, year to June, with rates per 1,000 people. All three surged after the pandemic and then fell back: UK net migration dropped from 944,000 at its peak to 77,000 in the year to June 2026, and Canada's from 1.1 million to 150,000.",
+  "description": "UK net migration fell from 944,000 at its peak to 77,000 in the year to June 2026, and Canada's from 1.1 million to 150,000; all three countries surged after the pandemic and then fell back. Net international migration to the United States, the United Kingdom and Canada, year to June, with rates per 1,000 people.",
   "licenses": [
     {
       "name": "US-PD",
@@ -247,8 +247,7 @@
         ],
         "mark": {
           "type": "line",
-          "strokeWidth": 2.5,
-          "point": true
+          "strokeWidth": 2.5
         },
         "encoding": {
           "x": {
