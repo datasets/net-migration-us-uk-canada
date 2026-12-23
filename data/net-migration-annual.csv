@@ -9,11 +9,12 @@ United States,2017-06-30,Jul 2016 to Jun 2017,948392,325122128,2.92,"US Census B
 United States,2018-06-30,Jul 2017 to Jun 2018,719871,326838199,2.20,"US Census Bureau, population estimates Vintage 2020",estimate
 United States,2019-06-30,Jul 2018 to Jun 2019,568639,328329953,1.73,"US Census Bureau, population estimates Vintage 2020",estimate
 United States,2020-06-30,Jul 2019 to Jun 2020,477029,329484123,1.45,"US Census Bureau, population estimates Vintage 2020",estimate
-United States,2021-06-30,Jul 2020 to Jun 2021,376026,332100166,1.13,"US Census Bureau, population estimates Vintage 2025",estimate
-United States,2022-06-30,Jul 2021 to Jun 2022,1672112,333996304,5.01,"US Census Bureau, population estimates Vintage 2025",estimate
-United States,2023-06-30,Jul 2022 to Jun 2023,2264137,336755052,6.72,"US Census Bureau, population estimates Vintage 2025",estimate
-United States,2024-06-30,Jul 2023 to Jun 2024,2734468,340003797,8.04,"US Census Bureau, population estimates Vintage 2025",estimate
-United States,2025-06-30,Jul 2024 to Jun 2025,1262202,341784857,3.69,"US Census Bureau, population estimates Vintage 2025",estimate
+United States,2021-06-30,Jul 2020 to Jun 2021,376010,332099860,1.13,"US Census Bureau, population estimates Vintage 2026",estimate
+United States,2022-06-30,Jul 2021 to Jun 2022,1672104,333995990,5.01,"US Census Bureau, population estimates Vintage 2026",estimate
+United States,2023-06-30,Jul 2022 to Jun 2023,2264060,336754661,6.72,"US Census Bureau, population estimates Vintage 2026",estimate
+United States,2024-06-30,Jul 2023 to Jun 2024,2734459,340004012,8.04,"US Census Bureau, population estimates Vintage 2026",estimate
+United States,2025-06-30,Jul 2024 to Jun 2025,1256385,341786890,3.68,"US Census Bureau, population estimates Vintage 2026",estimate
+United States,2026-06-30,Jul 2025 to Jun 2026,-28344,342294771,-0.08,"US Census Bureau, population estimates Vintage 2026",estimate
 United Kingdom,2012-06-30,Jul 2011 to Jun 2012,162000,63710500,2.54,"ONS long-term international migration, provisional, YE June 2026 (Table 1)",estimate
 United Kingdom,2013-06-30,Jul 2012 to Jun 2013,215000,64138200,3.35,"ONS long-term international migration, provisional, YE June 2026 (Table 1)",estimate
 United Kingdom,2014-06-30,Jul 2013 to Jun 2014,248000,64618700,3.84,"ONS long-term international migration, provisional, YE June 2026 (Table 1)",estimate

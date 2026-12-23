@@ -1,7 +1,7 @@
 {
   "name": "net-migration-us-uk-canada",
   "title": "Net Migration to the US, UK and Canada",
-  "description": "UK net migration fell from 944,000 at its peak to 77,000 in the year to June 2026, and Canada's from 1.1 million to 150,000; all three countries surged after the pandemic and then fell back. Net international migration to the United States, the United Kingdom and Canada, year to June, with rates per 1,000 people.",
+  "description": "America lost slightly more people to migration than it gained in the year to June 2026, two years after a net gain of 2.7 million. UK net migration fell from 944,000 at its peak to 77,000, and Canada's from 1.1 million to 150,000. Net international migration to the United States, the United Kingdom and Canada, year to June, with rates per 1,000 people.",
   "licenses": [
     {
       "name": "US-PD",
@@ -21,8 +21,8 @@
   ],
   "sources": [
     {
-      "title": "US Census Bureau, Vintage 2025 national and state population estimates (NST-EST2025-ALLDATA)",
-      "path": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/state/totals/NST-EST2025-ALLDATA.csv"
+      "title": "US Census Bureau, Vintage 2026 national and state population estimates (NST-EST2026-ALLDATA)",
+      "path": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2026/state/totals/NST-EST2026-ALLDATA.csv"
     },
     {
       "title": "US Census Bureau, Vintage 2020 national population estimates (NST-EST2020-alldata)",
@@ -51,7 +51,7 @@
   ],
   "upkeep": {
     "mode": "frozen",
-    "snapshot": "2026-12-13"
+    "snapshot": "2026-12-23"
   },
   "resources": [
     {
@@ -219,7 +219,7 @@
           {
             "name": "status",
             "type": "string",
-            "description": "final, updated or preliminary, as Statistics Canada labels the year (July to June) the quarter falls in"
+            "description": "final, updated or preliminary: the least settled label Statistics Canada gives any component for that quarter"
           }
         ],
         "primaryKey": [
@@ -231,7 +231,7 @@
   "views": [
     {
       "name": "net-migration-rate",
-      "title": "Net migration surged in Canada and the UK after 2021, then fell sharply",
+      "title": "Net migration surged after the pandemic, then collapsed in all three countries",
       "resources": [
         "net-migration-annual"
       ],

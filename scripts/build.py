@@ -25,7 +25,7 @@ def us_rows():
     rows = []
     for fname, vintage, years in [
         ("nst-est2020-alldata.csv", "Vintage 2020", range(2011, 2021)),
-        ("NST-EST2025-ALLDATA.csv", "Vintage 2025", range(2021, 2026)),
+        ("NST-EST2026-ALLDATA.csv", "Vintage 2026", range(2021, 2027)),
     ]:
         with open(A / fname, encoding="latin-1") as f:
             us = next(r for r in csv.DictReader(f) if r["NAME"] == "United States")
@@ -96,8 +96,13 @@ def canada_net(recs):
 
 
 def ca_status(year_ending):
-    """Statistics Canada table notes (Dec 2026): components final to 2022/2023, updated for 2023/2024 and 2024/2025, preliminary for 2025/2026."""
+    """Statistics Canada table notes (Dec 2026): components final to 2022/2023, updated for 2023/2024 and 2024/2025, preliminary from 2025/2026."""
     return "preliminary" if year_ending >= 2026 else "updated" if year_ending >= 2024 else "final"
+
+
+def ca_quarter_status(quarter):
+    """Table 17-10-0040 notes (16 Dec 2026): final to June 2023, updated to March 2026, preliminary from April 2026."""
+    return "preliminary" if quarter >= "2026-04" else "updated" if quarter >= "2023-07" else "final"
 
 
 def ca_rows():
@@ -120,7 +125,7 @@ def ca_quarterly():
             quarter_start=f"{k}-01", immigrants=c["Immigrants"], net_emigration=c["Net emigration"],
             net_non_permanent_residents=c["Net non-permanent residents"],
             net_international_migration=c["net"],
-            status=ca_status(int(k[:4]) + (1 if int(k[5:7]) >= 7 else 0))))
+            status=ca_quarter_status(k)))
     return rows
 
 
