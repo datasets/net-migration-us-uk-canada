@@ -1,7 +1,7 @@
 {
   "name": "net-migration-us-uk-canada",
   "title": "Net Migration to the US, UK and Canada",
-  "description": "America lost slightly more people to migration than it gained in the year to June 2026, two years after a net gain of 2.7 million. UK net migration fell from 944,000 at its peak to 77,000, and Canada's from 1.1 million to 150,000. Net international migration to the United States, the United Kingdom and Canada, year to June, with rates per 1,000 people.",
+  "description": "The US lost slightly more people to migration than it gained in the year to June 2026, two years after a net gain of 2.7 million. Over the same two years Canada's net migration fell from 1.1 million to 150,000, and the UK's from 649,000 to 77,000. Yearly figures, with rates per 1,000 people.",
   "licenses": [
     {
       "name": "US-PD",
@@ -256,7 +256,8 @@
             "timeUnit": "year",
             "axis": {
               "title": "Year to June",
-              "format": "%Y"
+              "format": "%Y",
+              "grid": false
             }
           },
           "y": {
@@ -278,8 +279,8 @@
               ],
               "range": [
                 "#c2410c",
-                "#1d4ed8",
-                "#15803d"
+                "#8b929d",
+                "#111827"
               ]
             },
             "legend": {
@@ -299,7 +300,8 @@
             "gridColor": "#e5e5e5"
           }
         }
-      }
+      },
+      "description": "People moving in minus people leaving, per 1,000 residents, in years to June. The latest figures are estimates and may be revised."
     }
   ],
   "status": "structured"
