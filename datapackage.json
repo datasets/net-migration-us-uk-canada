@@ -301,7 +301,7 @@
           }
         }
       },
-      "description": "People moving in minus people leaving, per 1,000 residents, in years to June. The latest figures are estimates and may be revised."
+      "description": "People moving in minus people leaving, per 1,000 residents, in years to June. US and UK methods changed around 2021, so compare earlier years with care. The latest figures are estimates and may be revised."
     }
   ],
   "status": "structured"
